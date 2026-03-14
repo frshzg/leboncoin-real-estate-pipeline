@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+
+# Data
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
